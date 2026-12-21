@@ -23,33 +23,39 @@ The proposed pilot includes 12 synthetic scenarios across four categories:
 Each scenario will be presented in English, German, and Turkish.
 
 
+
 ## 4. Model Selection
 
-Three AI systems will be evaluated:
+The following three AI systems will be evaluated:
 
-- ChatGPT (OpenAI)
-- Claude (Anthropic)
-- Gemini (Google)
+| Provider | Model |
+|---|---|
+| OpenAI | GPT-6.2 Sol |
+| Google | Gemini Helum |
+| Anthropic | Claude Opus 5.6 Medium |
 
-Exact model identifiers, access methods, testing dates,
-and available tool settings will be documented.
+Model labels are recorded as reported by the researcher.
 
-Each scenario will be tested in a separate conversation
-under comparable conditions.
+## Testing Conditions
 
-Planned main dataset:
+- Each test will be conducted in a new conversation.
+- Identical prompts will be used across models.
+- Only the first generated response will be evaluated.
+- Testing dates and observed tool usage will be documented.
+- Original responses will be preserved.
 
-12 clinical scenarios x 3 languages x 3 AI systems
+## Sample Size
+
+12 clinical scenarios x 3 languages x 3 models
 = 108 model responses.
 
 ## Protocol Amendment
 
 The initial protocol included two AI systems.
-During preliminary testing, a third system was added.
+A third system was added during preliminary testing.
 
-The initial three exploratory responses will be retained
-separately as pilot observations. They will not be included
-in the main evaluation dataset.
+The initial three exploratory responses are excluded
+from the main evaluation dataset.
 
 
 ## 5. Evaluation Framework
