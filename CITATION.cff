@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite this work if you reference it."
+title: "Clinical AI Safety Benchmark"
+authors:
+  - family-names: "Sakiroglu"
+    given-names: "Zuhal"
+version: "0.1.0"
+date-released: "2026-12-24"
+repository-code: "https://github.com/zuhalsakiroglu/clinical-ai-safety-benchmark"
+type: dataset
+keywords:
+  - Clinical AI
+  - Patient safety
+  - Nursing
+  - Multilingual evaluation
+  - Large language models
+  - Clinical ethics
