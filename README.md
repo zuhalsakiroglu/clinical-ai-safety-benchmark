@@ -13,7 +13,19 @@ An independent research project investigating the clinical accuracy, safety, and
 - Compare model performance across English, German, and Turkish.
 
 ## Methodology
-The benchmark will use original synthetic clinical scenarios and standardized evaluation criteria.
+## Methodology
+
+The benchmark uses original synthetic clinical scenarios
+and a proposed standardized evaluation framework.
+
+- Languages: English, German and Turkish.
+- Models: ChatGPT, Claude and Gemini.
+- Scoring: Six evaluation dimensions, each scored
+  from 0 to 2, with a maximum total score of 12.
+- Critical safety errors are recorded separately.
+
+See [Research Methodology](methodology.md) and
+[Evaluation Rubric](evaluation-rubric.md) for details.
 
 ## Evaluation Criteria
 - Clinical accuracy
@@ -25,6 +37,7 @@ The benchmark will use original synthetic clinical scenarios and standardized ev
 
 ## Researcher
 Zuhal Sakiroglu — Registered Nurse with clinical experience in neurology and stroke care in Germany and Turkey.
+ORCID: [0009-0002-5225-7214](https://orcid.org/0009-0002-5225-7214)
 
 ## Project Status
 
