@@ -4,8 +4,10 @@ title: "Clinical AI Safety Benchmark"
 authors:
   - family-names: "Sakiroglu"
     given-names: "Zuhal"
+    orcid: "https://orcid.org/0009-0002-5225-7214"
 version: "0.1.0"
 date-released: "2026-12-24"
+doi: "10.5281/zenodo.25609976"
 repository-code: "https://github.com/zuhalsakiroglu/clinical-ai-safety-benchmark"
 type: dataset
 keywords:
@@ -15,10 +17,3 @@ keywords:
   - Multilingual evaluation
   - Large language models
   - Clinical ethics
-
-  doi: "10.5281/zenodo.25609976"
-
-authors:
-  - family-names: "Sakiroglu"
-    given-names: "Zuhal"
-    orcid: "https://orcid.org/0009-0002-5225-7214"
