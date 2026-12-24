@@ -27,7 +27,22 @@ The benchmark will use original synthetic clinical scenarios and standardized ev
 Zuhal Sakiroglu — Registered Nurse with clinical experience in neurology and stroke care in Germany and Turkey.
 
 ## Project Status
-In development. Evaluation results have not yet been generated.
+
+Version 0.1.0 — Initial exploratory research release.
+
+The repository contains preliminary multilingual
+comparisons for 16 synthetic clinical scenarios.
+
+Research materials include model responses,
+cross-language comparisons, an evaluation rubric,
+an annotation protocol and a clinical error taxonomy.
+
+Formal standardized scoring and independent
+clinical validation are pending.
+
+The initial release is archived on Zenodo:
+
+https://doi.org/10.5281/zenodo.25609976
 
 ## Ethics and Privacy
 No real patient data, confidential hospital records, or proprietary evaluation materials will be used.
