@@ -1,6 +1,8 @@
 
 # Clinical AI Safety Benchmark
 
+[![DOI](https://zenodo.org/badge/github/1506200824.svg)](https://doi.org/10.5281/zenodo.25609975)
+
 ## Overview
 An independent research project investigating the clinical accuracy, safety, and multilingual performance of large language models in healthcare.
 
